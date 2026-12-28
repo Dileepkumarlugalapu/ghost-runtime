@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1a2b"/>
+      <stop offset="100%" stop-color="#06090f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="34" y="34" width="1132" height="562" rx="20" fill="none" stroke="#1d2a3d" stroke-width="2"/>
+  <polygon points="108,108 134,134 108,160 82,134" fill="#ff8a1f"/>
+  <text x="156" y="148" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="6">GHOST</text>
+  <rect x="890" y="106" width="224" height="50" rx="25" fill="#3ad995" fill-opacity="0.12" stroke="#3ad995" stroke-width="2"/>
+  <text x="928" y="139" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="21" font-weight="700" fill="#3ad995">VERIFIED &#10003;</text>
+  <text x="84" y="256" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="58" font-weight="800" fill="#dce5f2">The Black-Box Flight Recorder</text>
+  <text x="84" y="324" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="58" font-weight="800" fill="#ff8a1f">for AI Agents.</text>
+  <text x="84" y="396" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="24" fill="#7e8fa8">Approve &#8594; Wrap &#8594; SHA-256 Diff &#8594; Ed25519 Receipt</text>
+  <rect x="84" y="446" width="1030" height="92" rx="12" fill="#071019" stroke="#1d2a3d" stroke-width="2"/>
+  <text x="112" y="486" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" fill="#7e8fa8">OTHER AGENTS: "Done!" (trust me)</text>
+  <text x="112" y="519" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="19" fill="#3ad995">GHOST: Ed25519 Passport + E-STOP + independent SHA-256 verification</text>
+</svg>

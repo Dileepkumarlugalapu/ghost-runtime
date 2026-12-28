@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghost-runtime"
+version = "0.1.0"
+description = "The Black-Box Flight Recorder for AI Agents — local approval gate, E-STOP, SHA-256 file diffs, and Ed25519-signed Evidence Passport."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.12"
+dependencies = [
+  "cryptography>=42",
+]
+keywords = ["ai-agents", "security", "audit", "ed25519", "safety", "prompt-injection", "local-first"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+ghost = "ghost_runtime.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ghost_runtime*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
